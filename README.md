@@ -31,7 +31,3 @@ Il n'a donc pas été retenu pour la démo.
 ## Limites
 Comparaison faite sans RAG, sur 10 questions, sans évaluation par un médecin.
 Certaines données sources contiennent des erreurs.
-
-## Références
-Projet inspiré d'un dépôt GitHub de Fatima-Achbout, dont les fichiers de données ont été réutilisés.
-Code préparé avec l'aide d'un assistant IA (Claude).
